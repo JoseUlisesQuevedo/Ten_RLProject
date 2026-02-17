@@ -1,0 +1,2 @@
+# Checkpoints directory for saved model weights
+# .gitkeep ensures this directory is tracked by git even when empty

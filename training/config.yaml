@@ -1,0 +1,41 @@
+# Training hyperparameters configuration
+#
+# This file should contain:
+#
+# model:
+#   architecture: resnet
+#   num_residual_blocks: 6
+#   num_filters: 128
+#
+# ppo:
+#   learning_rate: 0.0003
+#   batch_size: 256
+#   n_steps: 2048
+#   n_epochs: 10
+#   gamma: 0.99
+#   gae_lambda: 0.95
+#   clip_range: 0.2
+#   clip_range_vf: null
+#   ent_coef: 0.01  # Entropy coefficient for exploration
+#   vf_coef: 0.5    # Value function coefficient
+#   max_grad_norm: 0.5
+#
+# training:
+#   total_timesteps: 10000000
+#   opponent: self  # random, heuristic, mcts, self
+#   opponent_strength: 500  # For MCTS: num simulations
+#   eval_freq: 50000
+#   save_freq: 100000
+#   
+# evaluation:
+#   num_eval_games: 100
+#   eval_opponents:
+#     - random
+#     - heuristic
+#     - mcts_500
+#     - mcts_1000
+#
+# wandb:
+#   project: ten-rl
+#   entity: null
+#   name: ppo-baseline

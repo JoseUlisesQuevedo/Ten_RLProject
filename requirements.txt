@@ -1,0 +1,30 @@
+# Python dependencies for Ten RL Project
+#
+# Core dependencies:
+# numpy>=1.24.0              # Array operations, board representation
+# pytest>=7.4.0              # Unit testing framework
+# pytest-cov>=4.1.0          # Test coverage reporting
+#
+# Game interface:
+# pygame>=2.5.0              # GUI rendering
+# click>=8.1.0               # CLI argument parsing (alternative to argparse)
+#
+# Machine learning:
+# torch>=2.0.0               # Neural network framework
+# gymnasium>=0.29.0          # RL environment interface (replaces gym)
+# stable-baselines3>=2.1.0   # PPO implementation and RL algorithms
+#
+# Experiment tracking:
+# wandb>=0.15.0              # Weights & Biases experiment tracking
+# tensorboard>=2.14.0        # TensorBoard logging (alternative to wandb)
+#
+# Development tools:
+# jupyter>=1.0.0             # Notebook environment
+# matplotlib>=3.7.0          # Plotting and visualization
+# seaborn>=0.12.0            # Statistical plotting
+# black>=23.0.0              # Code formatting
+# pylint>=2.17.0             # Code linting
+#
+# Optional / Advanced:
+# # ray[rllib]>=2.6.0        # Distributed RL training (if scaling up)
+# # numba>=0.57.0            # JIT compilation for performance optimization
